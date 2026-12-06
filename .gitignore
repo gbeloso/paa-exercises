@@ -53,3 +53,11 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Executáveis compilados deste projeto (sem extensão)
+P2/p2
+P3/p3
+Backpack/bckpck
+LIS/lis
+Palindromo/p
+postos/postos
